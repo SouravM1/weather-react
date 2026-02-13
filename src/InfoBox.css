@@ -1,0 +1,138 @@
+.InfoBox {
+  text-align: center;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.InfoBox h2 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: inherit;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+.InfoBox .MuiCard-root {
+  background: #ffffff !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .InfoBox .MuiCard-root {
+    background: rgba(30, 30, 30, 0.9) !important;
+  }
+}
+
+.InfoBox .MuiCard-root:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.InfoBox .MuiCardMedia-root {
+  height: 200px !important;
+}
+
+.InfoBox .MuiCardContent-root {
+  padding: 1.5rem !important;
+  background: #f9fafb !important;
+}
+
+.InfoBox .MuiTypography-h5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.InfoBox .MuiTypography-body2 {
+  text-align: left;
+  color: #111827;
+}
+
+.InfoBox .MuiTypography-body2 p {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.InfoBox .MuiTypography-body2 p:last-child {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 2px solid rgba(0, 0, 0, 0.1);
+  font-style: italic;
+  text-align: center;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .InfoBox {
+    padding: 0.5rem;
+  }
+  
+  .InfoBox h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .cardContainer {
+    max-width: 100%;
+  }
+  
+  .InfoBox .MuiCardMedia-root {
+    height: 160px !important;
+  }
+  
+  .InfoBox .MuiCardContent-root {
+    padding: 1rem !important;
+  }
+  
+  .InfoBox .MuiTypography-body2 p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .InfoBox .MuiTypography-body2 p:last-child {
+    border-top-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.weather-details div {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.6rem;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #111827;
+}

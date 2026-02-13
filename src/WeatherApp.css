@@ -1,0 +1,108 @@
+/* .weather-app-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.app-subtitle {
+  margin: -1rem 0 0 0;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 400;
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-title {
+    font-size: 2rem;
+  }
+  
+  .app-subtitle {
+    font-size: 0.9rem;
+    margin-top: -0.5rem;
+  }
+  
+  .weather-app-container {
+    gap: 1.5rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-subtitle {
+    color: rgba(255, 255, 255, 0.6);
+  }
+} */
+
+.weather-app-container {
+  width: 95%;
+  max-width: 700px;
+  background: rgba(249, 250, 251, 0.98);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 2.5rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  color: #0f172a;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #0f172a 0%, #2563eb 45%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.app-subtitle {
+  margin: -1rem 0 0 0;
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .weather-app-container {
+    padding: 2rem 1.5rem;
+    gap: 1.75rem;
+  }
+  
+  .app-title {
+    font-size: 2.1rem;
+  }
+  
+  .app-subtitle {
+    font-size: 0.95rem;
+  }
+}

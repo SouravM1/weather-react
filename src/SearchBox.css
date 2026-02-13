@@ -1,0 +1,83 @@
+.SearchBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.SearchBox form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+  padding: 1.25rem 1.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.SearchBox form .MuiTextField-root {
+  width: 100%;
+}
+
+.SearchBox form .MuiInputLabel-root {
+  color: #2563eb !important;
+}
+
+.SearchBox form .MuiButton-root {
+  min-width: 120px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: none;
+  border-radius: 999px;
+}
+
+.SearchBox .error-message {
+  color: #d32f2f;
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 1rem;
+  background-color: rgba(211, 47, 47, 0.1);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .SearchBox {
+    padding: 1rem;
+  }
+  
+  .SearchBox form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    max-width: 100%;
+    padding: 1rem;
+  }
+
+  .SearchBox form .MuiButton-root {
+    width: 100%;
+  }
+
+  .SearchBox .error-message {
+    width: 100%;
+    text-align: left;
+  }
+}
